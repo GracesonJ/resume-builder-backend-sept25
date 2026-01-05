@@ -1,0 +1,747 @@
+{
+  "all-resumes": [
+    {
+      "id": "c3fc",
+      "professionalData": {
+        "name": "Graceson",
+        "jobTitle": "Developer",
+        "location": "Kakkanad",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "4d67",
+      "professionalData": {
+        "name": "Sijo Johnson",
+        "jobTitle": "Tester",
+        "location": "Kakkanad",
+        "email": "sijo@gmail.com",
+        "phone": "7894561230",
+        "github": "github",
+        "linkedin": "linkedin",
+        "portfolio": "portfolio"
+      },
+      "educationData": {
+        "course": "Btech",
+        "college": "srm",
+        "university": "srm",
+        "year": "2025"
+      },
+      "experience": {
+        "jobRole": "web developer",
+        "company": "luminar",
+        "jobLocation": "kakkanad",
+        "duration": "6months"
+      },
+      "skills": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT",
+        "REACT",
+        "Angular"
+      ],
+      "summary": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsam expedita totam deleniti veritatis atque, doloribus iste eius architecto explicabo exercitationem ipsum, culpa deserunt optio aperiam! Vel in rem assumenda voluptates."
+    },
+    {
+      "id": "78e6",
+      "professionalData": {
+        "name": "vs",
+        "jobTitle": "svsd",
+        "location": "dsv",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "9eb0",
+      "professionalData": {
+        "name": "vs",
+        "jobTitle": "svsd",
+        "location": "dsv",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "561a",
+      "professionalData": {
+        "name": "vs",
+        "jobTitle": "svsd",
+        "location": "dsv",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "918d",
+      "professionalData": {
+        "name": "sfbfss",
+        "jobTitle": "bsfb",
+        "location": "sfbfsb",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "3b7b",
+      "professionalData": {
+        "name": "sbdbsfb",
+        "jobTitle": "sbsdbs",
+        "location": "bfsbfsbfsbfs",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "58f1",
+      "professionalData": {
+        "name": "sdvsd",
+        "jobTitle": "sdvs",
+        "location": "sdvdsvds",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "bd32",
+      "professionalData": {
+        "name": "sdvs",
+        "jobTitle": "dsvs",
+        "location": "vsdvds",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "aa55",
+      "professionalData": {
+        "name": "dsvsbfsb",
+        "jobTitle": "sfbsfb",
+        "location": "fsbfsb",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "1260",
+      "professionalData": {
+        "name": "svsd",
+        "jobTitle": "vsdv",
+        "location": "sbfsb",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "763f",
+      "professionalData": {
+        "name": "SFbsfbfsb",
+        "jobTitle": "fsbfs",
+        "location": "bfsbfsb",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "c486",
+      "professionalData": {
+        "name": "gergerge",
+        "jobTitle": "ergergerg",
+        "location": "gdbgbgf",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "8d7a",
+      "professionalData": {
+        "name": "svbsbsfbs",
+        "jobTitle": "bbkihbkj",
+        "location": "nknhkjnkjbn",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "5585",
+      "professionalData": {
+        "name": "sbvfbfsbsfbfs",
+        "jobTitle": "iuohuhouhou",
+        "location": "houhouhou",
+        "email": "oihouh",
+        "phone": "uhuoh",
+        "github": "oiuihoiu",
+        "linkedin": "houhou",
+        "portfolio": "huo"
+      },
+      "educationData": {
+        "course": "kjhu",
+        "college": "hlhnhkhk",
+        "university": "nukn",
+        "year": "kuhkuh"
+      },
+      "experience": {
+        "jobRole": "kljmuhk",
+        "company": "hkuhkumh",
+        "jobLocation": "kuhiuh",
+        "duration": "miyhknjkmu"
+      },
+      "skills": [],
+      "summary": "khujuhkn"
+    },
+    {
+      "id": "4f85",
+      "professionalData": {
+        "name": "sdvdsvsdvds",
+        "jobTitle": "uhiuh",
+        "location": "iuhiuh",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "00bb",
+      "professionalData": {
+        "name": "sdvsdv",
+        "jobTitle": "sfbsf",
+        "location": "hygygi",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "54d5",
+      "professionalData": {
+        "name": "svs",
+        "jobTitle": "sfbfs",
+        "location": "bfsbsfsf",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "d343",
+      "professionalData": {
+        "name": "Graceson",
+        "jobTitle": "Developer",
+        "location": "Kakkanad",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "105b",
+      "professionalData": {
+        "name": "sdvs",
+        "jobTitle": "dvs",
+        "location": "vsdvs",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "31ed",
+      "professionalData": {
+        "name": "Sijo Johnson",
+        "jobTitle": "Software Tester ",
+        "location": "Kakkanad",
+        "email": "Graceson@gmail.com",
+        "phone": "7894561253",
+        "github": "Graceson@gmail.com",
+        "linkedin": "Graceson@gmail.com",
+        "portfolio": "Graceson@gmail.com"
+      },
+      "educationData": {
+        "course": "Graceson@gmail.com",
+        "college": "Graceson@gmail.com",
+        "university": "Graceson@gmail.com",
+        "year": "Graceson@gmail.com"
+      },
+      "experience": {
+        "jobRole": "Graceson@gmail.com",
+        "company": "Graceson@gmail.com",
+        "jobLocation": "Graceson@gmail.com",
+        "duration": "Graceson@gmail.com"
+      },
+      "skills": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT",
+        "DEVOPS"
+      ],
+      "summary": "Graceson@gmail.comGraceson@gmail.comGraceson@gmail.comGraceson@gmail.comGraceson@gmail.comGraceson@gmail.comGraceson@gmail.comGraceson@gmail.comGraceson@gmail.comGraceson@gmail.com"
+    },
+    {
+      "id": "662a",
+      "professionalData": {
+        "name": "Graceson Johnson",
+        "jobTitle": "sbvfs",
+        "location": "bfsbfs",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "dab3",
+      "professionalData": {
+        "name": "Graceson J ",
+        "jobTitle": "Developer ",
+        "location": "Kakkanad ",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "a096",
+      "professionalData": {
+        "name": "sdvds",
+        "jobTitle": "dsvdsv",
+        "location": "dsvds",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "32be",
+      "professionalData": {
+        "name": "ascac",
+        "jobTitle": "aca",
+        "location": "cascasc",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "7b24",
+      "professionalData": {
+        "name": "Graceson",
+        "jobTitle": "Graceson",
+        "location": "Graceson",
+        "email": "Graceson",
+        "phone": "Graceson",
+        "github": "https://www.myntra.com/",
+        "linkedin": "https://www.myntra.com/",
+        "portfolio": "https://www.myntra.com/"
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "HTML",
+        "CSS"
+      ],
+      "summary": ""
+    },
+    {
+      "professionalData": {
+        "name": "Jithu John",
+        "jobTitle": "Jithu John",
+        "location": "Jithu John",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": "ToO59rx"
+    }
+  ]
+}
